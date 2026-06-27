@@ -1,0 +1,5 @@
+# Make the app's knowledge objects (props/transforms/sourcetypes) readable
+# globally so searches resolve fields regardless of the active app context.
+[]
+access = read : [ * ], write : [ admin, power ]
+export = system
